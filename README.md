@@ -206,6 +206,15 @@ API documentation:
 http://127:0.0.1:8000/docs
 ```
 
+### 6. Run tests ###
+
+In the `backend` directory, run the following to go through the tests:
+
+```
+uv run pytest
+```
+
+
 # License #
 
 This project is developed as an academic/software engineering project.
